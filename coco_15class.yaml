@@ -1,0 +1,19 @@
+names:
+  0: person
+  1: backpack
+  2: handbag
+  3: bottle
+  4: cup
+  5: chair
+  6: tv
+  7: laptop
+  8: mouse
+  9: keyboard
+  10: cell phone
+  11: book
+  12: clock
+  13: scissors
+  14: pen
+path: c:\Users\HP\OneDrive - Higher Education Commission\Desktop\6th sem\comp vision\cvfinal\datasets\classroom_sample
+train: images\train
+val: images\val
